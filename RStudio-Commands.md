@@ -20,3 +20,6 @@
 * df <- data.frame() to create data frame, must be the same number of observations
 * for easier readability, can break lines within parentheses after comma 
 * ::- go to this package and use command from this package ex) stats::filter
+* select(dataframe, col, col)- slims down data by selecting certain columns
+* filter works for rows
+* 
