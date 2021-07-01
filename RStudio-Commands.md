@@ -3,7 +3,7 @@
 * commit and push to save and update changes to code on Github
 * na.rm = TRUE - removes NA from data when pulling statistics
 * rm( ) removes selected dataframe
-* if spaces in header use ``
+* if spaces in header use `  `
 * c(0:36) creates a sequence, : means increase by 1
 * (...)- input of a function or mathematical function
 * [...]- indices or location values
