@@ -22,5 +22,5 @@
 * ::- go to this package and use command from this package ex) stats::filter
 * select(dataframe, col, col)- slims down data by selecting certain columns
 * filter works for rows
-* pivot_longer- lengthen data
-* pivot_wider- widen data
+* pivot_longer- lengthen data (computer can read it easier)
+* pivot_wider- widen data (more logical for us to read)
