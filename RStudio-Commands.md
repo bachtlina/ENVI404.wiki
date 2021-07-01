@@ -24,3 +24,4 @@
 * filter works for rows
 * pivot_longer- lengthen data (computer can read it easier)
 * pivot_wider- widen data (more logical for us to read)
+* paste- sticks given things together
