@@ -5,3 +5,12 @@
 * rm( ) removes selected dataframe
 * if spaces in header use ``
 * c(0:36) creates a sequence, : means increase by 1
+* (...)- input of a function or mathematical function
+* [...]- indices or location values
+* {...}- loop command
+* = something is equal
+* == test of equality
+* logical operators: ==, <, <=, >, >=, !=
+* [...,...] Number of rows, number of columns
+* [...,] row, all columns
+* [,...] all rows, column
