@@ -1,5 +1,5 @@
 * knit- output to word, pdf or html
-* ``` means code
+* "```" means code
 * {r in R 
 * echo = FALSE - does not pass it to the document
 * link with [ ]( ) .
