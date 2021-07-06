@@ -3,4 +3,4 @@
 * start looking for data sets for data project
 
 7/6/21
-thesis template
+* thesis template
