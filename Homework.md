@@ -4,3 +4,6 @@
 
 7/6/21
 * thesis template
+
+7/8/21
+* revise from comments
