@@ -7,3 +7,6 @@
 
 7/8/21 Thursday
 * revise from comments
+
+7/13/21 Tuesday
+Heinz Field Windrose
