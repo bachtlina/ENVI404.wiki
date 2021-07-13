@@ -26,3 +26,6 @@
 * pivot_wider- widen data (more logical for us to read)
 * paste- sticks given things together
 * na_if(..) changes values such as -9999 to NA
+* nrow- number of rows
+* colSums- adds columns up
+* rep- repeat
