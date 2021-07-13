@@ -12,4 +12,4 @@
 * element_blank- means don't put those in the plot
 * *Text* * italics 
 * **Text** ** bold
-
+* when saving images, important to save as EPS
