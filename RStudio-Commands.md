@@ -29,3 +29,5 @@
 * nrow- number of rows
 * colSums- adds columns up
 * rep- repeat
+
+Rcolorbrewer: https://www.r-graph-gallery.com/38-rcolorbrewers-palettes.html
