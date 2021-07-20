@@ -29,6 +29,7 @@
 * nrow- number of rows
 * colSums- adds columns up
 * rep- repeat
+* filter(str_detect(column, "what you're looking for))- useful when needing to separate values 
 
 Rmarkdown/graphing
 * knit- output to word, pdf or html
