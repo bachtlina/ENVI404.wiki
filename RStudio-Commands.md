@@ -73,11 +73,13 @@ Rmarkdown/graphing
 * **Text** ** bold
 * when saving images, important to save as EPS
 * theme(aspect.ratio= 1) makes ggplot graph a square, important in publications
+
 library(grid)
 library(gridExtra)
 * grid.arrange helps to place multiple graphs together
      * ex) grid.arrange(p1, p2, arrangeGrob(p3, p4, p5, p6, nrow=4), nrow=1, top = "Allegheny River")- p1 and p2 are in one row together, arrangeGrob adds next 4 graphs on the side in 4 rows
      * when using arrangeGrob to place multiple graphs together, top = will give you universal title, right = textGrob("") and left = textGrob("") will place titles on left and right, bottom = textGrob("") will give footnote
+
 library(latex2exp)
 * helpful when using subscripts and superscripts
         * ex) TeX('$W_i$') makes i subscript
