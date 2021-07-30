@@ -16,8 +16,11 @@
 * == test of equality
 * logical operators: ==, <, <=, >, >=, !=
 * [...,...] Number of rows, number of columns
+       * [1,2] 1st row, 2nd colun
 * [...,] row, all columns
+       * [2,] 2nd row, all columns
 * [,...] all rows, column
+       * [,3] all rows, 3rd column 
 * c- concatenate, stacks them
       * ex) c(1,4,6,12,8,24) creates column with those numbers 
 * cbind- adds lists to create columns
@@ -35,7 +38,7 @@
 * pivot_longer- lengthen data (computer can read it easier)
 * pivot_wider- widen data (more logical for us to read)
 * paste- sticks given things together
-* na_if(..) changes values such as -9999 to NA
+* na_if(..) ex) na_if(-9999) changes values such as -9999 to NA
 * nrow- number of rows
      * ex) in loop if you want to select each row in data prcp (i in 1:nrow(prcp))
      * ex) ggplot2-grid.arrange(p1, p2, nrow=1) tells it to create one row with both graphs 
@@ -43,6 +46,8 @@
 * rep- repeat
      * ex) > rep(8,4)- 8 8 8 8,  rep(NA,6)- NA NA NA NA NA NA, rep(1:5)- 1 2 3 4 5
 * filter(str_detect(column, "what you're looking for))- useful when needing to separate values 
+* if there is an issue with ï.. being placed in data header (rename(fr, time = ï..time))
+* create array to fill with data ex) uiuj <- array(NA, dim = c(3,3)) 3 rows by 3 columns, fills with NA until data is placed within
 
 Rmarkdown/graphing
 * knit- output to word, pdf or html
