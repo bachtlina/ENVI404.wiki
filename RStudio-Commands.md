@@ -46,7 +46,7 @@
 * rep- repeat
      * ex) > rep(8,4)- 8 8 8 8,  rep(NA,6)- NA NA NA NA NA NA, rep(1:5)- 1 2 3 4 5
 * filter(str_detect(column, "what you're looking for))- useful when needing to separate values 
-* if there is an issue with ï.. being placed in data header (rename(fr, time = ï..time))
+* if there is an issue with ï.. being placed in data header (rename(df, time = ï..time))
 * create array to fill with data ex) uiuj <- array(NA, dim = c(3,3)) 3 rows by 3 columns, fills with NA until data is placed within
 
 Rmarkdown/graphing
