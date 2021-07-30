@@ -58,20 +58,26 @@ Rmarkdown/graphing
        ``` (ends chunk)
 * echo = FALSE - does not pass it to the document
      * want to run plot but not show code that comes along with plot
+* warning = FALSE - hides warning messages from showing up in knitted document
 * link with "[ ]    ( )"
 * two spaces at the end of lines so R Markdown knows to go to the next line
 * ggplot- exclusively uses data frames, + allows you to layer
 * geom_bar specifies bar graph
 * ggtitle() allows you to create a title for graph
-* labs- labels (x = "", y = "")
+* labs- labels (x = "", y = "") or xlab() ylab()
 * xlim, ylim to set limits
       * ex) xlim(-2, 2) ylim(-2, 2)
 * element_blank- means don't put those in the plot
+      * ex) if i want to remove x axis title- axis.title.x = element_blank()
 * *Text* * italics 
 * **Text** ** bold
 * when saving images, important to save as EPS
 * theme(aspect.ratio= 1) makes ggplot graph a square, important in publications
+library(grid)
+library(gridExtra)
 * grid.arrange helps to place multiple graphs together
      * ex) grid.arrange(p1, p2, arrangeGrob(p3, p4, p5, p6, nrow=4), nrow=1, top = "Allegheny River")- p1 and p2 are in one row together, arrangeGrob adds next 4 graphs on the side in 4 rows
+     * when using arrangeGrob to place multiple graphs together, top = will give you universal title, right = and left = will place titles on left and     right, bottom = will give footnote
+* textGrob 
 
 Rcolorbrewer: https://www.r-graph-gallery.com/38-rcolorbrewers-palettes.html
