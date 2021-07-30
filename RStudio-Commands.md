@@ -1,14 +1,14 @@
 * "#" creates a comment that will not be read as code
-      * helpful to place comments next to code so you remember what you did when coming back to the code later
+       * helpful to place comments next to code so you remember what you did when coming back to the code later
 * Tools-Global Options- Git/SVN allows you to get SSH key to connect to GitHub
 * commit and push to save and update changes to code on GitHub
 * na.rm = TRUE - removes NA from data when pulling statistics
 * rm( ) removes selected data frame
-      * ex) df in environment but you want to remove it rm(df)
+       * ex) df in environment but you want to remove it rm(df)
 * if spaces in header use ``
-      * ex)`Title with space`
+       * ex)`Title with space`
 * c(-:-) creates a sequence, : means increase by 1
-      * ex) c(1:36)-1,2,3,4,5,6,...36
+       * ex) c(1:36)-1,2,3,4,5,6,...36
 * (...)- input of a function or mathematical function
 * [...]- indices or location values
 * {...}- loop command
@@ -19,7 +19,7 @@
 * [...,] row, all columns
 * [,...] all rows, column
 * c- concatenate, stacks them
-     * ex) c(1,4,6,12,8,24) creates column with those numbers 
+      * ex) c(1,4,6,12,8,24) creates column with those numbers 
 * cbind- adds lists to create columns
      * ex) columns <- cbind(column1, column2, column3)
 * rbind- adds lists to create rows
@@ -37,9 +37,11 @@
 * paste- sticks given things together
 * na_if(..) changes values such as -9999 to NA
 * nrow- number of rows
-     * ex) in loop if you want to select each row 
+     * ex) in loop if you want to select each row in data prcp (i in 1:nrow(prcp))
+     * ex) ggplot2-grid.arrange(p1, p2, nrow=1) tells it to create one row with both graphs 
 * colSums- adds columns up
 * rep- repeat
+     * ex) 
 * filter(str_detect(column, "what you're looking for))- useful when needing to separate values 
 
 Rmarkdown/graphing
