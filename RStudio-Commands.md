@@ -41,14 +41,18 @@
      * ex) ggplot2-grid.arrange(p1, p2, nrow=1) tells it to create one row with both graphs 
 * colSums- adds columns up
 * rep- repeat
-     * ex) 
+     * ex) > rep(8,4)- 8 8 8 8,  rep(NA,6)- NA NA NA NA NA NA, rep(1:5)- 1 2 3 4 5
 * filter(str_detect(column, "what you're looking for))- useful when needing to separate values 
 
 Rmarkdown/graphing
 * knit- output to word, pdf or html
 * "```" means code
 * {r in R 
+     * ``` (starts chunk)
+          {r}
+       ``` (ends chunk)
 * echo = FALSE - does not pass it to the document
+     * want to run plot but not show code that comes along with plot
 * link with "[ ]    ( )"
 * two spaces at the end of lines so R Markdown knows to go to the next line
 * ggplot- exclusively uses data frames, + allows you to layer
@@ -56,9 +60,13 @@ Rmarkdown/graphing
 * ggtitle() allows you to create a title for graph
 * labs- labels (x = "", y = "")
 * xlim, ylim to set limits
+      * ex) xlim(-2, 2) ylim(-2, 2)
 * element_blank- means don't put those in the plot
 * *Text* * italics 
 * **Text** ** bold
 * when saving images, important to save as EPS
+* theme(aspect.ratio= 1) makes ggplot graph a square, important in publications
+* grid.arrange helps to place multiple graphs together
+     * ex) grid.arrange(p1, p2, arrangeGrob(p3, p4, p5, p6, nrow=4), nrow=1, top = "Allegheny River")- p1 and p2 are in one row together, arrangeGrob adds next 4 graphs on the side in 4 rows
 
 Rcolorbrewer: https://www.r-graph-gallery.com/38-rcolorbrewers-palettes.html
