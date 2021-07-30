@@ -77,6 +77,7 @@ Rmarkdown/graphing
 library(grid)
 library(gridExtra)
 * grid.arrange helps to place multiple graphs together
+* need to name graph letter and number- p1 <- ggplot(...)
      * ex) grid.arrange(p1, p2, arrangeGrob(p3, p4, p5, p6, nrow=4), nrow=1, top = "Allegheny River")- p1 and p2 are in one row together, arrangeGrob adds next 4 graphs on the side in 4 rows
      * when using arrangeGrob to place multiple graphs together, top = will give you universal title, right = textGrob("") and left = textGrob("") will place titles on left and right, bottom = textGrob("") will give footnote
 
